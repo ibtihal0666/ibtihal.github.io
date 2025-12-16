@@ -1,0 +1,182 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1c1c27, #3b3b4f);
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column; /* ❗ يخلّي العناصر فوق بعض */
+    
+    align-items: center;
+
+    font-family: 'Share Tech Mono', monospace;
+}
+
+        .logo-box{
+            text-align: center;
+            margin-bottom: -5px;
+        }
+        .logo-box img{
+            width: 200px;
+            height: auto;
+        }
+       .top-header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: -100px;
+}
+
+
+        .logo {
+    height: 150px; /* بدليه كيما تحبي */
+    cursor: pointer;
+    display: block;
+    margin: 0 auto; /* باش يجي في الوسط */
+}
+
+
+        .container {
+            background: rgba(255,255,255,0.05);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            width: 350px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.3);
+            margin: 55px 0;
+        }
+
+        h2 {
+            text-align: center;
+            color: white;
+            font-size: 26px;
+            margin-bottom: 25px;
+        }
+
+        label {
+            color: #ddd;
+            font-size: 14px;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            border-radius: 5px;
+            border: none;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            background: #2b2b3a;
+            color: #fff;
+            font-size: 14px;
+            font-family: "Share Tech Mono", monospace;
+        }
+
+        select {
+            width: 96%;
+            padding: 13px;
+            border-radius: 5px;
+            border: none;
+            background: #2b2b3a;
+            color: #fff;
+            margin-bottom: 20px;
+            font-size: 14px;
+            font-family: "Share Tech Mono", monospace;
+        }
+
+        button {
+            width: 96%;
+            padding: 12px;
+            background: #6c4df4;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: 'Share Tech Mono', monospace;
+            
+        }
+
+        button:hover {
+            background: #866dff;
+            
+        }
+        .project-management {
+    background: #1e1e1e;
+    padding: 50px;
+    border-radius: 10px;
+    color: white;
+    margin-top: 200px;
+}
+
+.project-management h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.add-btn {
+    background: #4CAF50;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background: #43a047;
+}
+
+.project-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.project-table th, .project-table td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+    text-align: left;
+}
+
+.progress-bar {
+    width: 120px;
+    height: 8px;
+    background: #333;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.progress-bar span {
+    height: 100%;
+    display: block;
+    background: #ff4081;
+    border-radius: 4px;
+}
+
+.edit-btn, .delete-btn {
+    padding: 6px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.edit-btn {
+    background: #2196F3;
+    color: white;
+}
+
+.edit-btn:hover {
+    background: #1976d2;
+}
+
+.delete-btn {
+    background: #ff5252;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #e53935;
+}

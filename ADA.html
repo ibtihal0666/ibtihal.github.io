@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in to ADA</title>
+    <link rel="stylesheet" href="style.css">
+    
+     
+
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+   
+</head>
+
+<body>
+ <div class="logo-box">
+    <header class="top-header">
+        <img src="77-removebg-preview.png" alt="ADA Logo" class="logo">
+    </header>
+</div>
+    <div class="container">
+        <h2 id="title">Login as Client</h2>
+
+        <label>Select type:</label>
+        <select id="userType" onchange="changeTitle()">
+            <option value="client">Client</option>
+            <option value="developer">Developer</option>
+        </select>
+
+        <label>Username</label>
+        <input type="text" placeholder="Enter username">
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+
+        <button>Login</button>
+    </div>
+<script src="script.js"></script>
+    
+</body>
+</html>

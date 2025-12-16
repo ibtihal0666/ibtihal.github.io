@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Developer Connect</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Share Tech Mono", monospace;
+            background: #0d0d13;
+            color: white;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 1;
+            z-index: 100;
+        }
+
+        .navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #6c5ce7;
+        }
+        .navbar .logo img{
+            height: auto;
+            width: 200px;
+        }
+
+        .navbar .nav-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .navbar button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            color: white;
+            background: #6c5ce7;
+            transition: 0.3s;
+            font-family: "Share Tech Mono", monospace;
+        }
+
+        .navbar button:hover { background: #a29bfe;  }
+
+        .navbar .signup-btn { background: #00b894; font-family: "Share Tech Mono", monospace;}
+        .navbar .signup-btn:hover { background: #55efc4; }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 120px 20px 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #6c5ce7;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* ABOUT US */
+        .about {
+            background: rgba(255,255,255,0.05);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #00cec9;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* SIGN UP FORM */
+        .signup-form {
+            max-width: 400px;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.06);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .signup-form h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #6c5ce7;
+            font-family: "Share Tech Mono", monospace;
+        }
+
+        .signup-form input {
+            width: 90%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: none;
+            background: rgba(255,255,255,0.08);
+            color: white;
+            font-size: 16px;
+            font-family: "Share Tech Mono", monospace;
+        }
+        .signup-form select{
+            width: 96%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: none;
+            background: rgba(255,255,255,0.08);
+            color: rgb(255, 255, 255);
+            
+            font-size: 16px;
+            font-family: "Share Tech Mono", monospace;
+        
+        }
+        
+
+        .signup-form input::placeholder { color: #ccc; }
+
+        .signup-form button {
+            width: 96%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            background: #6c5ce7;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            font-family: "Share Tech Mono", monospace;
+        }
+
+        .signup-form button:hover { background: #a29bfe; }
+
+        /* SUBSCRIPTION PLANS */
+        .plans {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 60px 20px;
+        }
+
+        .plan-card {
+            background: rgba(255,255,255,0.06);
+            padding: 30px 20px;
+            border-radius: 12px;
+            text-align: center;
+            width: 280px;
+            transition: 0.3s;
+        }
+
+        .plan-card:hover {
+            background: rgba(255,255,255,0.12);
+            transform: translateY(-5px);
+        }
+
+        .plan-card h3 {
+            color: #6c5ce7;
+            margin-bottom: 10px;
+        }
+
+        .plan-card p {
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+
+        .plan-card .price {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .plan-card button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #00b894;
+            color: white;
+            transition: 0.3s;
+            font-family: "Share Tech Mono", monospace;
+        }
+
+        .plan-card button:hover {
+            background: #55efc4;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            opacity: 0.6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo">
+            <img src="77-removebg-preview.png" alt="logo">
+        </div>
+        <div class="nav-links">
+            <a href="ADA.html" style="text-decoration:none;"><button>Log In</button></a>
+            <a href="#signup" style="text-decoration:none;"><button class="signup-btn">Sign Up</button></a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Connect with the Best Developers</h1>
+        <p>Developer Connect is a platform that links clients with skilled developers. Find your ideal developer or get hired as a professional developer, all in one place.</p>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="about">
+        <h2>About Us</h2>
+        <p>Our mission is to bridge the gap between clients looking for software solutions and talented developers seeking projects. Whether you are a client or a developer, our platform provides the perfect environment to collaborate, grow, and succeed together.<br>Contact us<br>ibtihalnoui06@gmail.com - amina.ada@gmail.com<br>07 00 00 00 00</p>
+    </div>
+
+    <!-- SUBSCRIPTION PLANS -->
+    <div class="plans">
+        <div class="plan-card">
+            <h3>Free Plan</h3>
+            <p>Basic features to get started</p>
+            <div class="price">Free</div>
+            <p>Access limited projects, basic messaging, and profile listing.</p>
+            <button>Choose Plan</button>
+        </div>
+
+        <div class="plan-card">
+            <h3>Premium Plan</h3>
+            <p>Advanced features for professionals</p>
+            <div class="price">$9.99 / month</div>
+            <p>Unlimited project access, priority support, analytics, and more.</p>
+            <button>Subscribe Now</button>
+        </div>
+    </div>
+
+    <!-- SIGN UP FORM -->
+    <div id="signup" class="signup-form">
+        <h3>Sign Up</h3>
+        <form action="#">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <select required>
+                <option value="">Register as</option>
+                <option value="developer">Developer</option>
+                <option value="client">Client</option>
+            </select>
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <footer>© 2025 ADA - Developer Connect -- All rights reserved</footer>
+
+</body>
+</html>
